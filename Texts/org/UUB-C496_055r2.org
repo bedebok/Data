@@ -5,7 +5,7 @@
 | Locus      | 55r9        |
 | Work       | MDB320      |
 | Language   | gml         |
-| qStatus    | transcribed |
+| Status    | transcribed |
 |------------+-------------|
 
 * Transcription

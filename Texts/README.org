@@ -94,7 +94,7 @@
 | [[./org/Holm-A-0042_095v.org]]       | A 42          | Golden Coronation Prayer                     | KRONGEBET MDB105      | da         | proofread   | converted |
 | [[./org/Kalmar-0033_037v.org]]       | Kalmar 33     | Magnificat                                   | MAGNIFICAT            | la         | proofread   | converted |
 | [[./org/Kalmar-0033_139v.org]]       | Kalmar 33     | Owner's prayer                               |                       | da         | begun       |           |
-| [[./org/Koln-W52_139v.org]]          | Köln W 52     | Das goldene Krongebet                        | KRONGEBET             | gml        | begun       |           |
+| [[./org/Koln-W52_167r.org][./org/Koln-W52_167r.org]]          | Köln W 52     | Das goldene Krongebet                        | KRONGEBET             | gml        | transcribed |           |
 | [[./org/Lund-0035_023v.org]]         | Mh 35         | Magnificat                                   | MAGNIFICAT            | da         | proofread   | converted |
 | [[./org/Lund-0035_038v.org]]         | Mh 35         | Five Wounds of Christ                        | WOUNDS MDB81          | da         | proofread   | converted |
 | [[./org/Lund-0035_064v.org]]         | Mh 35         | Golden Coronation Prayer                     | KRONGEBET MDB105      | da         | proofread   | converted |
@@ -116,7 +116,10 @@
 | [[../org/UUB-C496_001v.org]]         | UUB C 496     | A prayer to Christ's body                    |                       | gml        | transcribed |           |
 | [[../org/UUB-C496_002r.org]]         | UUB C 496     | A prayer to God, Christ, Mary and the Saints |                       | gml        | transcribed |           |
 | [[../org/UUB-C496_003r.org]]         | UUB C 496     | A prayer for after eating                    |                       | gml        | proofread   | converted |
-| [[./org/UUB-C496_019v.org]]          | UUB C 496     | Prayers for the entire day                   |                       | gml        | begun       |           |
+| [[./org/UUB-C496_009r.org]]          | UUB C 496     | Adoro Te                                     | ADORO_TE              | gml        | proofread   |           |
+| [[./org/UUB-C496_019v.org]]          | UUB C 496     | Prayers for the entire day                   |                       | gml        | transcribed |           |
+| [[./org/UUB-C496_055r.org]]          | UUB C 496     | A prayer for sadness                         |                       | gml        | proofread   |           |
+| [[./org/UUB-C496_055r2.org]]         | UUB C 496     | A prayer to St. Christopher                  | CHRISTOPHER MDB320    | gml        | transcribed |           |
 | [[./org/UUB-C496_091v.org]]          | UUB C 496     | A rhymed prayer to the Virgin Mary           |                       | gml        | proofread   | converted |
 | [[./org/UUB-C496_095r.org]]          | UUB C 496     | Das goldene Krongebet                        | KRONGEBET             | gml        | begun       |           |
 | [[./org/UUB-C496_119r.org]]          | UUB C 496     | Ave manus dextra                             | AVE_MANUS_DEXTRA      | gml        | transcribed |           |

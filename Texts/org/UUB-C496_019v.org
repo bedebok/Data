@@ -1,7 +1,12 @@
 #+TITLE: Prayers for the entire day
-| MS       | UBB C 496  |
-| Location | 19v-21v    |
-| Language | Low German |
+
+|------------+-------------|
+| Manuscript | C 496       |
+| Locus      | 19v7 21v    |
+| Work       |             |
+| Language   | gml         |
+| Status     | transcribed |
+|------------+-------------|
 
 * Transcription
 ** Rubric
