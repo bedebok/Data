@@ -127,7 +127,10 @@ stub bw
 | DATE       |               |
 | PROVENANCE |               |
 |------------+---------------|
-Must be dated to after 1528, since it contains Poul Helgesen's translation of Athanasius. Language appears to mix in Swecisms, possibly pointing to a Swedish exemplar? (Though not for Helgesen). Some think Swedish scribe, though I have found a few instances of "uo" for long o, which may point to Jutland. Check to see if calendar points to Aarhus, where there was a Carmelite monastery.
+Must be dated to after 1528, since it contains Poul Helgesen's translation of Athanasius. 
+Language appears to mix in Swecisms, possibly pointing to a Swedish exemplar? (Though not for Helgesen). 
+Some think Swedish scribe, though I have found a few instances of "uo" for long o, which may point to Jutland. 
+Check to see if calendar points to Aarhus, where there was a Carmelite monastery.
 
 
 * Contents
